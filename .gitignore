@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.spec
+ResearchPDFConverter_Windows_x64_Portable.zip
+SHA256.txt
+*.log
